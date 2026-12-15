@@ -1,0 +1,794 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE ode SYSTEM "content.dtd">
+<ode xmlns="http://www.intef.es/xsd/ode" version="2.0">
+<userPreferences>
+  <userPreference>
+    <key>theme</key>
+    <value>meca</value>
+  </userPreference>
+</userPreferences>
+<odeResources>
+  <odeResource>
+    <key>odeId</key>
+    <value>20261215142708TJ53CF</value>
+  </odeResource>
+  <odeResource>
+    <key>odeVersionId</key>
+    <value>20261215142708IJMX2M</value>
+  </odeResource>
+  <odeResource>
+    <key>exe_version</key>
+    <value>4.0.3</value>
+  </odeResource>
+</odeResources>
+<odeProperties>
+  <odeProperty>
+    <key>pp_title</key>
+    <value>SPA17-002 moteur de modelisme 6cc</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_lang</key>
+    <value>fr</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_license</key>
+    <value>creative commons: attribution - share alike 4.0</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_licenseUrl</key>
+    <value>https://creativecommons.org/licenses/by-sa/4.0/</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_theme</key>
+    <value>meca</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_exelearning_version</key>
+    <value>v4.0.3</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_modified</key>
+    <value>1797341231809</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_addExeLink</key>
+    <value>true</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_addPagination</key>
+    <value>false</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_addSearchBox</key>
+    <value>false</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_addAccessibilityToolbar</key>
+    <value>false</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_addMathJax</key>
+    <value>false</value>
+  </odeProperty>
+  <odeProperty>
+    <key>exportSource</key>
+    <value>true</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_globalFont</key>
+    <value>default</value>
+  </odeProperty>
+</odeProperties>
+<odeNavStructures>
+<odeNavStructure>
+  <odePageId>page-mxoqk7ab-a709iy2dk</odePageId>
+  <odeParentPageId></odeParentPageId>
+  <pageName>Présentation</pageName>
+  <odeNavStructureOrder>0</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Présentation</value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-mxoqk7ab-a709iy2dk</odePageId>
+      <odeBlockId>block-mxoqk7ab-eat9xlbnz</odeBlockId>
+      <blockName>Mise en situation</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>0</odePagStructureOrder>
+      <odePagStructureProperties>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-mxoqk7ab-a709iy2dk</odePageId>
+          <odeBlockId>block-mxoqk7ab-eat9xlbnz</odeBlockId>
+          <odeIdeviceId>idevice-mxoqk7ac-zcn90tfu8</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<p>   Le moteur thermique étudié est un monocylindre 2 temps, de 6 cm3 de marque  OSMAX, il est utilisé pour propulser des modèles réduits d'avions  à hélice, fonctionnant avec un mélange de méthanol, nytrométhane et d’huile de synthèse ou de ricin.</p>
+<p><img src="{{context_path}}/content/resources/img0.png" width="424" height="353" alt="qdqq" /></p>]]></htmlView>
+          <jsonProperties><![CDATA[{"textTextarea":"<p>   Le moteur thermique étudié est un monocylindre 2 temps, de 6 cm3 de marque  OSMAX, il est utilisé pour propulser des modèles réduits d'avions  à hélice, fonctionnant avec un mélange de méthanol, nytrométhane et d’huile de synthèse ou de ricin.</p>\n<p><img src=\"{{context_path}}/content/resources/img0.png\" width=\"424\" height=\"353\" alt=\"qdqq\" /></p>"}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+    <odePagStructure>
+      <odePageId>page-mxoqk7ab-a709iy2dk</odePageId>
+      <odeBlockId>block-mxoqk7ac-eifw3noxi</odeBlockId>
+      <blockName>CARACTÉRISTIQUES TECHNIQUES:</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-mxoqk7ab-a709iy2dk</odePageId>
+          <odeBlockId>block-mxoqk7ac-eifw3noxi</odeBlockId>
+          <odeIdeviceId>idevice-mxoqk7ac-qk32crp5u</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<p>- Moteur 2 Temps<br />- Cylindrée : 5,90 cm3<br />- Fréquence de rotation: 2500 à 15000 tours/min .<br />- Poids : 256 grammes<br />- Hélice recommandée : 10 x 5 ou 10 x 5,5<br />- Prix : 80 €uros TTC<br />- Carburant : Mélange de méthanol, nytrométhane et de synthèse ou de ricin<br />- Allumage : Bougie Glow-Plug portée au rouge par une tension de 1,5 v lors du démarrage</p>]]></htmlView>
+          <jsonProperties><![CDATA[{"textTextarea":"<p>- Moteur 2 Temps<br />- Cylindrée : 5,90 cm3<br />- Fréquence de rotation: 2500 à 15000 tours/min .<br />- Poids : 256 grammes<br />- Hélice recommandée : 10 x 5 ou 10 x 5,5<br />- Prix : 80 €uros TTC<br />- Carburant : Mélange de méthanol, nytrométhane et de synthèse ou de ricin<br />- Allumage : Bougie Glow-Plug portée au rouge par une tension de 1,5 v lors du démarrage</p>"}]]></jsonProperties>
+          <odeComponentsOrder>1</odeComponentsOrder>
+          <odeComponentsProperties>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+    <odePagStructure>
+      <odePageId>page-mxoqk7ab-a709iy2dk</odePageId>
+      <odeBlockId>block-mxoqk7ac-npiz9f5uz</odeBlockId>
+      <blockName>Cycle de fonctionnement d’un moteur thermique 2 temps</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>2</odePagStructureOrder>
+      <odePagStructureProperties>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-mxoqk7ab-a709iy2dk</odePageId>
+          <odeBlockId>block-mxoqk7ac-npiz9f5uz</odeBlockId>
+          <odeIdeviceId>idevice-mxoqk7ac-ieoi76lws</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<p><img src="{{context_path}}/content/resources/img0.1.png" width="587" height="580" alt="qezr" /></p>
+<p><video width="320" height="240" controls="controls">
+<source src="{{context_path}}/content/resources/Moteur_avec_sous-ensemble_perspective.mp4" type="video/mp4" /></video></p>]]></htmlView>
+          <jsonProperties><![CDATA[{"textTextarea":"<p><img src=\"{{context_path}}/content/resources/img0.1.png\" width=\"587\" height=\"580\" alt=\"qezr\" /></p>\n<p><video width=\"320\" height=\"240\" controls=\"controls\">\n<source src=\"{{context_path}}/content/resources/Moteur_avec_sous-ensemble_perspective.mp4\" type=\"video/mp4\" /></video></p>"}]]></jsonProperties>
+          <odeComponentsOrder>2</odeComponentsOrder>
+          <odeComponentsProperties>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-mxoqk7ab-u8w3enl9j</odePageId>
+  <odeParentPageId></odeParentPageId>
+  <pageName>Télèchargements :</pageName>
+  <odeNavStructureOrder>1</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Télèchargements :</value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-mxoqk7ab-u8w3enl9j</odePageId>
+      <odeBlockId>block-mxoqk7ac-ntb9wawoe</odeBlockId>
+      <blockName>File Attachments</blockName>
+      <iconName>assignment</iconName>
+      <odePagStructureOrder>0</odePagStructureOrder>
+      <odePagStructureProperties>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-mxoqk7ab-u8w3enl9j</odePageId>
+          <odeBlockId>block-mxoqk7ac-ntb9wawoe</odeBlockId>
+          <odeIdeviceId>idevice-mxoqk7ac-4nedxddpo</odeIdeviceId>
+          <odeIdeviceTypeName>file-attachment</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="fileAttachment-IDevice"><ul class="fileAttachment-list"><li class="fileAttachment-item fileAttachment-item--file"><a class="fileAttachment-link" href="{{context_path}}/content/resources/CAO17-002.zip" download="CAO17-002.zip"><span class="fileAttachment-text"><span class="fileAttachment-title">CAO17-002.zip</span></span></a></li></ul></div>]]></htmlView>
+          <jsonProperties><![CDATA[{"intro":"","showDescriptions":true,"attachments":[{"url":"{{context_path}}/content/resources/CAO17-002.zip","filename":"CAO17-002.zip","mimeType":"","size":0,"title":"","description":""}]}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-mxoqk7ab-zptu1cj76</odePageId>
+  <odeParentPageId></odeParentPageId>
+  <pageName>Nomenclature et schéma cinématique</pageName>
+  <odeNavStructureOrder>2</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Nomenclature et schéma cinématique</value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-mxoqk7ab-zptu1cj76</odePageId>
+      <odeBlockId>block-mxoqk7ac-j88ozsh51</odeBlockId>
+      <blockName>Nomenclature</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>0</odePagStructureOrder>
+      <odePagStructureProperties>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-mxoqk7ab-zptu1cj76</odePageId>
+          <odeBlockId>block-mxoqk7ac-j88ozsh51</odeBlockId>
+          <odeIdeviceId>idevice-mxoqk7ac-68z6q6sxm</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<table border="1" style="width: 95.1141%; border-style: dotted; border-color: #b04202; height: 230px;">
+<tbody>
+<tr style="height: 23px;">
+<td style="width: 7.80522%; height: 23px;">15</td>
+<td style="width: 8.06439%; height: 23px;">1</td>
+<td style="width: 34.6502%; height: 23px;"><a title="15" class="exe-dialog-link" rel="lightbox" href="#t837d9026-1858-194a-26db-2ad027a74830" id="link837d9026-1858-194a-26db-2ad027a74830">Coussinet Ø6</a></td>
+<td style="width: 88.4538%; height: 23px;">Cu Sn 8p</td>
+</tr>
+<tr style="height: 23px;">
+<td style="width: 7.80522%; height: 23px;">14</td>
+<td style="width: 8.06439%; height: 23px;">1</td>
+<td style="width: 34.6502%; height: 23px;"><a title="14" class="exe-dialog-link" rel="lightbox" href="#t9e7273c1-2bb4-e6d2-3685-d1a20d0bb744" id="link9e7273c1-2bb4-e6d2-3685-d1a20d0bb744">Piston</a></td>
+<td style="width: 88.4538%; height: 23px;">C35</td>
+</tr>
+<tr style="height: 23px;">
+<td style="width: 7.80522%; height: 23px;">13</td>
+<td style="width: 8.06439%; height: 23px;">1</td>
+<td style="width: 34.6502%; height: 23px;"><a title="13" class="exe-dialog-link" rel="lightbox" href="#t437eae68-0d25-e6b2-3f88-a00fb2ad3b59" id="link437eae68-0d25-e6b2-3f88-a00fb2ad3b59">Vilebrequin</a></td>
+<td style="width: 88.4538%; height: 23px;">C40</td>
+</tr>
+<tr style="height: 23px;">
+<td style="width: 7.80522%; height: 23px;">12</td>
+<td style="width: 8.06439%; height: 23px;">1</td>
+<td style="width: 34.6502%; height: 23px;"><a title="12" class="exe-dialog-link" rel="lightbox" href="#t827b3228-b335-26b7-957c-56a8d8d17943" id="link827b3228-b335-26b7-957c-56a8d8d17943">Bielle</a></td>
+<td style="width: 88.4538%; height: 23px;">EN AC - Al Cu5 Mg</td>
+</tr>
+<tr style="height: 23px;">
+<td style="width: 7.80522%; height: 23px;">11</td>
+<td style="width: 8.06439%; height: 23px;">1</td>
+<td style="width: 34.6502%; height: 23px;"><a title="11" class="exe-dialog-link" rel="lightbox" href="#t3e51c2b2-ff2e-a5d9-9df8-45b1066e46fa" id="link3e51c2b2-ff2e-a5d9-9df8-45b1066e46fa">Coussinet Ø5</a></td>
+<td style="width: 88.4538%; height: 23px;">Cu Sn 8p</td>
+</tr>
+<tr style="height: 23px;">
+<td style="width: 7.80522%; height: 23px;">10</td>
+<td style="width: 8.06439%; height: 23px;">1</td>
+<td style="width: 34.6502%; height: 23px;"><a title="10" class="exe-dialog-link" rel="lightbox" href="#t0913b4cf-6ab1-a1d5-c2d8-84614b0252cf" id="link0913b4cf-6ab1-a1d5-c2d8-84614b0252cf">Petit roulement</a></td>
+<td style="width: 88.4538%; height: 23px;"></td>
+</tr>
+<tr style="height: 23px;">
+<td style="width: 7.80522%; height: 23px;">9</td>
+<td style="width: 8.06439%; height: 23px;">1</td>
+<td style="width: 34.6502%; height: 23px;"><a title="9" class="exe-dialog-link" rel="lightbox" href="#t6aae2a68-7b0d-2a14-84eb-a9e0bb641f2a" id="link6aae2a68-7b0d-2a14-84eb-a9e0bb641f2a">Jonc</a></td>
+<td style="width: 88.4538%; height: 23px;"></td>
+</tr>
+<tr style="height: 23px;">
+<td style="width: 7.80522%; height: 23px;">8</td>
+<td style="width: 8.06439%; height: 23px;">1</td>
+<td style="width: 34.6502%; height: 23px;"><a title="8" class="exe-dialog-link" rel="lightbox" href="#t08ff851a-747b-785c-94d6-0edce08c0e65" id="link08ff851a-747b-785c-94d6-0edce08c0e65">Axe piston</a></td>
+<td style="width: 88.4538%; height: 23px;">C40</td>
+</tr>
+<tr style="height: 23px;">
+<td style="width: 7.80522%; height: 23px;">7</td>
+<td style="width: 8.06439%; height: 23px;">1</td>
+<td style="width: 34.6502%; height: 23px;"><a title="7" class="exe-dialog-link" rel="lightbox" href="#t8e150cbd-5a2f-dd6b-e079-df9084d8d90c" id="link8e150cbd-5a2f-dd6b-e079-df9084d8d90c">Grand Roulement</a></td>
+<td style="width: 88.4538%; height: 23px;"></td>
+</tr>
+<tr>
+<td style="width: 7.80522%;">6</td>
+<td style="width: 8.06439%;">1</td>
+<td style="width: 34.6502%;"><a title="6" class="exe-dialog-link" rel="lightbox" href="#teef6c498-3dbe-0287-7e66-078515866020" id="linkeef6c498-3dbe-0287-7e66-078515866020">Capot</a></td>
+<td style="width: 88.4538%;">EN AC-Al Si10Mg</td>
+</tr>
+<tr>
+<td style="width: 7.80522%;">5</td>
+<td style="width: 8.06439%;">1</td>
+<td style="width: 34.6502%;"><a title="5" class="exe-dialog-link" rel="lightbox" href="#tf61f5f6c-bf01-f801-baa1-a8c8aa893216" id="linkf61f5f6c-bf01-f801-baa1-a8c8aa893216">Joint Capot</a></td>
+<td style="width: 88.4538%;">Papier</td>
+</tr>
+<tr>
+<td style="width: 7.80522%;">4</td>
+<td style="width: 8.06439%;">10</td>
+<td style="width: 34.6502%;"><a title="4" class="exe-dialog-link" rel="lightbox" href="#t2c600dff-cc0f-b641-d24c-79e600b740a2" id="link2c600dff-cc0f-b641-d24c-79e600b740a2">Vis 3x15</a></td>
+<td style="width: 88.4538%;"></td>
+</tr>
+<tr>
+<td style="width: 7.80522%;">3</td>
+<td style="width: 8.06439%;">1</td>
+<td style="width: 34.6502%;"><a title="3" class="exe-dialog-link" rel="lightbox" href="#tbb32941f-0c69-6591-fa23-d966481d3338" id="linkbb32941f-0c69-6591-fa23-d966481d3338">Culasse</a></td>
+<td style="width: 88.4538%;">EN AC-Al Si10Mg</td>
+</tr>
+<tr>
+<td style="width: 7.80522%;">2</td>
+<td style="width: 8.06439%;">1</td>
+<td style="width: 34.6502%;"><a title="2" class="exe-dialog-link" rel="lightbox" href="#tdc9e4b7e-9b2b-0106-62e1-e62a52cefe32" id="linkdc9e4b7e-9b2b-0106-62e1-e62a52cefe32">Cylindre</a></td>
+<td style="width: 88.4538%;">C35</td>
+</tr>
+<tr>
+<td style="width: 7.80522%;">1</td>
+<td style="width: 8.06439%;">1</td>
+<td style="width: 34.6502%;"><a title="1" class="exe-dialog-link" rel="lightbox" href="#ta4aeeeff-0006-4eb2-ef47-35df9a0f255d" id="linka4aeeeff-0006-4eb2-ef47-35df9a0f255d">Carter Moteur</a></td>
+<td style="width: 88.4538%;">EN AC-Al Si10Mg</td>
+</tr>
+<tr>
+<td style="width: 7.80522%;"><strong>REP.</strong></td>
+<td style="width: 8.06439%;"><strong>Nbr.</strong></td>
+<td style="width: 34.6502%;"><strong>Désignation</strong></td>
+<td style="width: 88.4538%;"><strong>Matière</strong></td>
+</tr>
+</tbody>
+</table>
+<div id="ta4aeeeff-0006-4eb2-ef47-35df9a0f255d" class="exe-dialog-text js-hidden">
+<p></p>
+<p><img src="{{context_path}}/content/resources/img0.2.png" width="461" height="521" alt="rf" /></p>
+</div>
+<div id="tdc9e4b7e-9b2b-0106-62e1-e62a52cefe32" class="exe-dialog-text js-hidden">
+<p></p>
+<p><img src="{{context_path}}/content/resources/img1.png" width="351" height="560" alt="d" /></p>
+</div>
+<div id="tbb32941f-0c69-6591-fa23-d966481d3338" class="exe-dialog-text js-hidden">
+<p></p>
+<p><img src="{{context_path}}/content/resources/img2.png" width="613" height="500" alt="re" /></p>
+</div>
+<div id="t2c600dff-cc0f-b641-d24c-79e600b740a2" class="exe-dialog-text js-hidden">
+<p><img src="{{context_path}}/content/resources/img3.png" width="665" height="505" alt="edrge" /></p>
+</div>
+<div id="tf61f5f6c-bf01-f801-baa1-a8c8aa893216" class="exe-dialog-text js-hidden">
+<p><img src="{{context_path}}/content/resources/img4.png" width="407" height="594" alt="sd" /></p>
+</div>
+<div id="teef6c498-3dbe-0287-7e66-078515866020" class="exe-dialog-text js-hidden">
+<p><img src="{{context_path}}/content/resources/img5.png" width="478" height="515" alt="qsds" /></p>
+</div>
+<div id="t8e150cbd-5a2f-dd6b-e079-df9084d8d90c" class="exe-dialog-text js-hidden">
+<p><img src="{{context_path}}/content/resources/img6.png" width="485" height="489" alt="qsd" /></p>
+</div>
+<div id="t08ff851a-747b-785c-94d6-0edce08c0e65" class="exe-dialog-text js-hidden">
+<p><img src="{{context_path}}/content/resources/img7.png" width="757" height="581" alt="gdf" /></p>
+</div>
+<div id="t6aae2a68-7b0d-2a14-84eb-a9e0bb641f2a" class="exe-dialog-text js-hidden">
+<p><img src="{{context_path}}/content/resources/img8.png" width="416" height="524" alt="srfdd" /></p>
+</div>
+<div id="t0913b4cf-6ab1-a1d5-c2d8-84614b0252cf" class="exe-dialog-text js-hidden">
+<p><img src="{{context_path}}/content/resources/img9.png" width="519" height="489" alt="gfd" /></p>
+</div>
+<div id="t3e51c2b2-ff2e-a5d9-9df8-45b1066e46fa" class="exe-dialog-text js-hidden">
+<p><img src="{{context_path}}/content/resources/img10.png" width="561" height="501" alt="gt" /></p>
+</div>
+<div id="t827b3228-b335-26b7-957c-56a8d8d17943" class="exe-dialog-text js-hidden">
+<p><img src="{{context_path}}/content/resources/img11.png" width="243" height="628" alt="frs" /></p>
+</div>
+<div id="t437eae68-0d25-e6b2-3f88-a00fb2ad3b59" class="exe-dialog-text js-hidden">
+<p><img src="{{context_path}}/content/resources/img12.png" width="614" height="459" alt="gfds" /></p>
+</div>
+<div id="t9e7273c1-2bb4-e6d2-3685-d1a20d0bb744" class="exe-dialog-text js-hidden">
+<p><img src="{{context_path}}/content/resources/img13.png" width="547" height="548" alt="fgd" /></p>
+</div>
+<div id="t837d9026-1858-194a-26db-2ad027a74830" class="exe-dialog-text js-hidden">
+<p><img src="{{context_path}}/content/resources/img14.png" width="556" height="511" alt="gd" /></p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"textTextarea":"<table border=\"1\" style=\"width: 95.1141%; border-style: dotted; border-color: #b04202; height: 230px;\">\n<tbody>\n<tr style=\"height: 23px;\">\n<td style=\"width: 7.80522%; height: 23px;\">15</td>\n<td style=\"width: 8.06439%; height: 23px;\">1</td>\n<td style=\"width: 34.6502%; height: 23px;\"><a title=\"15\" class=\"exe-dialog-link\" rel=\"lightbox\" href=\"#t837d9026-1858-194a-26db-2ad027a74830\" id=\"link837d9026-1858-194a-26db-2ad027a74830\">Coussinet Ø6</a></td>\n<td style=\"width: 88.4538%; height: 23px;\">Cu Sn 8p</td>\n</tr>\n<tr style=\"height: 23px;\">\n<td style=\"width: 7.80522%; height: 23px;\">14</td>\n<td style=\"width: 8.06439%; height: 23px;\">1</td>\n<td style=\"width: 34.6502%; height: 23px;\"><a title=\"14\" class=\"exe-dialog-link\" rel=\"lightbox\" href=\"#t9e7273c1-2bb4-e6d2-3685-d1a20d0bb744\" id=\"link9e7273c1-2bb4-e6d2-3685-d1a20d0bb744\">Piston</a></td>\n<td style=\"width: 88.4538%; height: 23px;\">C35</td>\n</tr>\n<tr style=\"height: 23px;\">\n<td style=\"width: 7.80522%; height: 23px;\">13</td>\n<td style=\"width: 8.06439%; height: 23px;\">1</td>\n<td style=\"width: 34.6502%; height: 23px;\"><a title=\"13\" class=\"exe-dialog-link\" rel=\"lightbox\" href=\"#t437eae68-0d25-e6b2-3f88-a00fb2ad3b59\" id=\"link437eae68-0d25-e6b2-3f88-a00fb2ad3b59\">Vilebrequin</a></td>\n<td style=\"width: 88.4538%; height: 23px;\">C40</td>\n</tr>\n<tr style=\"height: 23px;\">\n<td style=\"width: 7.80522%; height: 23px;\">12</td>\n<td style=\"width: 8.06439%; height: 23px;\">1</td>\n<td style=\"width: 34.6502%; height: 23px;\"><a title=\"12\" class=\"exe-dialog-link\" rel=\"lightbox\" href=\"#t827b3228-b335-26b7-957c-56a8d8d17943\" id=\"link827b3228-b335-26b7-957c-56a8d8d17943\">Bielle</a></td>\n<td style=\"width: 88.4538%; height: 23px;\">EN AC - Al Cu5 Mg</td>\n</tr>\n<tr style=\"height: 23px;\">\n<td style=\"width: 7.80522%; height: 23px;\">11</td>\n<td style=\"width: 8.06439%; height: 23px;\">1</td>\n<td style=\"width: 34.6502%; height: 23px;\"><a title=\"11\" class=\"exe-dialog-link\" rel=\"lightbox\" href=\"#t3e51c2b2-ff2e-a5d9-9df8-45b1066e46fa\" id=\"link3e51c2b2-ff2e-a5d9-9df8-45b1066e46fa\">Coussinet Ø5</a></td>\n<td style=\"width: 88.4538%; height: 23px;\">Cu Sn 8p</td>\n</tr>\n<tr style=\"height: 23px;\">\n<td style=\"width: 7.80522%; height: 23px;\">10</td>\n<td style=\"width: 8.06439%; height: 23px;\">1</td>\n<td style=\"width: 34.6502%; height: 23px;\"><a title=\"10\" class=\"exe-dialog-link\" rel=\"lightbox\" href=\"#t0913b4cf-6ab1-a1d5-c2d8-84614b0252cf\" id=\"link0913b4cf-6ab1-a1d5-c2d8-84614b0252cf\">Petit roulement</a></td>\n<td style=\"width: 88.4538%; height: 23px;\"></td>\n</tr>\n<tr style=\"height: 23px;\">\n<td style=\"width: 7.80522%; height: 23px;\">9</td>\n<td style=\"width: 8.06439%; height: 23px;\">1</td>\n<td style=\"width: 34.6502%; height: 23px;\"><a title=\"9\" class=\"exe-dialog-link\" rel=\"lightbox\" href=\"#t6aae2a68-7b0d-2a14-84eb-a9e0bb641f2a\" id=\"link6aae2a68-7b0d-2a14-84eb-a9e0bb641f2a\">Jonc</a></td>\n<td style=\"width: 88.4538%; height: 23px;\"></td>\n</tr>\n<tr style=\"height: 23px;\">\n<td style=\"width: 7.80522%; height: 23px;\">8</td>\n<td style=\"width: 8.06439%; height: 23px;\">1</td>\n<td style=\"width: 34.6502%; height: 23px;\"><a title=\"8\" class=\"exe-dialog-link\" rel=\"lightbox\" href=\"#t08ff851a-747b-785c-94d6-0edce08c0e65\" id=\"link08ff851a-747b-785c-94d6-0edce08c0e65\">Axe piston</a></td>\n<td style=\"width: 88.4538%; height: 23px;\">C40</td>\n</tr>\n<tr style=\"height: 23px;\">\n<td style=\"width: 7.80522%; height: 23px;\">7</td>\n<td style=\"width: 8.06439%; height: 23px;\">1</td>\n<td style=\"width: 34.6502%; height: 23px;\"><a title=\"7\" class=\"exe-dialog-link\" rel=\"lightbox\" href=\"#t8e150cbd-5a2f-dd6b-e079-df9084d8d90c\" id=\"link8e150cbd-5a2f-dd6b-e079-df9084d8d90c\">Grand Roulement</a></td>\n<td style=\"width: 88.4538%; height: 23px;\"></td>\n</tr>\n<tr>\n<td style=\"width: 7.80522%;\">6</td>\n<td style=\"width: 8.06439%;\">1</td>\n<td style=\"width: 34.6502%;\"><a title=\"6\" class=\"exe-dialog-link\" rel=\"lightbox\" href=\"#teef6c498-3dbe-0287-7e66-078515866020\" id=\"linkeef6c498-3dbe-0287-7e66-078515866020\">Capot</a></td>\n<td style=\"width: 88.4538%;\">EN AC-Al Si10Mg</td>\n</tr>\n<tr>\n<td style=\"width: 7.80522%;\">5</td>\n<td style=\"width: 8.06439%;\">1</td>\n<td style=\"width: 34.6502%;\"><a title=\"5\" class=\"exe-dialog-link\" rel=\"lightbox\" href=\"#tf61f5f6c-bf01-f801-baa1-a8c8aa893216\" id=\"linkf61f5f6c-bf01-f801-baa1-a8c8aa893216\">Joint Capot</a></td>\n<td style=\"width: 88.4538%;\">Papier</td>\n</tr>\n<tr>\n<td style=\"width: 7.80522%;\">4</td>\n<td style=\"width: 8.06439%;\">10</td>\n<td style=\"width: 34.6502%;\"><a title=\"4\" class=\"exe-dialog-link\" rel=\"lightbox\" href=\"#t2c600dff-cc0f-b641-d24c-79e600b740a2\" id=\"link2c600dff-cc0f-b641-d24c-79e600b740a2\">Vis 3x15</a></td>\n<td style=\"width: 88.4538%;\"></td>\n</tr>\n<tr>\n<td style=\"width: 7.80522%;\">3</td>\n<td style=\"width: 8.06439%;\">1</td>\n<td style=\"width: 34.6502%;\"><a title=\"3\" class=\"exe-dialog-link\" rel=\"lightbox\" href=\"#tbb32941f-0c69-6591-fa23-d966481d3338\" id=\"linkbb32941f-0c69-6591-fa23-d966481d3338\">Culasse</a></td>\n<td style=\"width: 88.4538%;\">EN AC-Al Si10Mg</td>\n</tr>\n<tr>\n<td style=\"width: 7.80522%;\">2</td>\n<td style=\"width: 8.06439%;\">1</td>\n<td style=\"width: 34.6502%;\"><a title=\"2\" class=\"exe-dialog-link\" rel=\"lightbox\" href=\"#tdc9e4b7e-9b2b-0106-62e1-e62a52cefe32\" id=\"linkdc9e4b7e-9b2b-0106-62e1-e62a52cefe32\">Cylindre</a></td>\n<td style=\"width: 88.4538%;\">C35</td>\n</tr>\n<tr>\n<td style=\"width: 7.80522%;\">1</td>\n<td style=\"width: 8.06439%;\">1</td>\n<td style=\"width: 34.6502%;\"><a title=\"1\" class=\"exe-dialog-link\" rel=\"lightbox\" href=\"#ta4aeeeff-0006-4eb2-ef47-35df9a0f255d\" id=\"linka4aeeeff-0006-4eb2-ef47-35df9a0f255d\">Carter Moteur</a></td>\n<td style=\"width: 88.4538%;\">EN AC-Al Si10Mg</td>\n</tr>\n<tr>\n<td style=\"width: 7.80522%;\"><strong>REP.</strong></td>\n<td style=\"width: 8.06439%;\"><strong>Nbr.</strong></td>\n<td style=\"width: 34.6502%;\"><strong>Désignation</strong></td>\n<td style=\"width: 88.4538%;\"><strong>Matière</strong></td>\n</tr>\n</tbody>\n</table>\n<div id=\"ta4aeeeff-0006-4eb2-ef47-35df9a0f255d\" class=\"exe-dialog-text js-hidden\">\n<p></p>\n<p><img src=\"{{context_path}}/content/resources/img0.2.png\" width=\"461\" height=\"521\" alt=\"rf\" /></p>\n</div>\n<div id=\"tdc9e4b7e-9b2b-0106-62e1-e62a52cefe32\" class=\"exe-dialog-text js-hidden\">\n<p></p>\n<p><img src=\"{{context_path}}/content/resources/img1.png\" width=\"351\" height=\"560\" alt=\"d\" /></p>\n</div>\n<div id=\"tbb32941f-0c69-6591-fa23-d966481d3338\" class=\"exe-dialog-text js-hidden\">\n<p></p>\n<p><img src=\"{{context_path}}/content/resources/img2.png\" width=\"613\" height=\"500\" alt=\"re\" /></p>\n</div>\n<div id=\"t2c600dff-cc0f-b641-d24c-79e600b740a2\" class=\"exe-dialog-text js-hidden\">\n<p><img src=\"{{context_path}}/content/resources/img3.png\" width=\"665\" height=\"505\" alt=\"edrge\" /></p>\n</div>\n<div id=\"tf61f5f6c-bf01-f801-baa1-a8c8aa893216\" class=\"exe-dialog-text js-hidden\">\n<p><img src=\"{{context_path}}/content/resources/img4.png\" width=\"407\" height=\"594\" alt=\"sd\" /></p>\n</div>\n<div id=\"teef6c498-3dbe-0287-7e66-078515866020\" class=\"exe-dialog-text js-hidden\">\n<p><img src=\"{{context_path}}/content/resources/img5.png\" width=\"478\" height=\"515\" alt=\"qsds\" /></p>\n</div>\n<div id=\"t8e150cbd-5a2f-dd6b-e079-df9084d8d90c\" class=\"exe-dialog-text js-hidden\">\n<p><img src=\"{{context_path}}/content/resources/img6.png\" width=\"485\" height=\"489\" alt=\"qsd\" /></p>\n</div>\n<div id=\"t08ff851a-747b-785c-94d6-0edce08c0e65\" class=\"exe-dialog-text js-hidden\">\n<p><img src=\"{{context_path}}/content/resources/img7.png\" width=\"757\" height=\"581\" alt=\"gdf\" /></p>\n</div>\n<div id=\"t6aae2a68-7b0d-2a14-84eb-a9e0bb641f2a\" class=\"exe-dialog-text js-hidden\">\n<p><img src=\"{{context_path}}/content/resources/img8.png\" width=\"416\" height=\"524\" alt=\"srfdd\" /></p>\n</div>\n<div id=\"t0913b4cf-6ab1-a1d5-c2d8-84614b0252cf\" class=\"exe-dialog-text js-hidden\">\n<p><img src=\"{{context_path}}/content/resources/img9.png\" width=\"519\" height=\"489\" alt=\"gfd\" /></p>\n</div>\n<div id=\"t3e51c2b2-ff2e-a5d9-9df8-45b1066e46fa\" class=\"exe-dialog-text js-hidden\">\n<p><img src=\"{{context_path}}/content/resources/img10.png\" width=\"561\" height=\"501\" alt=\"gt\" /></p>\n</div>\n<div id=\"t827b3228-b335-26b7-957c-56a8d8d17943\" class=\"exe-dialog-text js-hidden\">\n<p><img src=\"{{context_path}}/content/resources/img11.png\" width=\"243\" height=\"628\" alt=\"frs\" /></p>\n</div>\n<div id=\"t437eae68-0d25-e6b2-3f88-a00fb2ad3b59\" class=\"exe-dialog-text js-hidden\">\n<p><img src=\"{{context_path}}/content/resources/img12.png\" width=\"614\" height=\"459\" alt=\"gfds\" /></p>\n</div>\n<div id=\"t9e7273c1-2bb4-e6d2-3685-d1a20d0bb744\" class=\"exe-dialog-text js-hidden\">\n<p><img src=\"{{context_path}}/content/resources/img13.png\" width=\"547\" height=\"548\" alt=\"fgd\" /></p>\n</div>\n<div id=\"t837d9026-1858-194a-26db-2ad027a74830\" class=\"exe-dialog-text js-hidden\">\n<p><img src=\"{{context_path}}/content/resources/img14.png\" width=\"556\" height=\"511\" alt=\"gd\" /></p>\n</div>"}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+    <odePagStructure>
+      <odePageId>page-mxoqk7ab-zptu1cj76</odePageId>
+      <odeBlockId>block-mxoqk7ad-ij6wd939g</odeBlockId>
+      <blockName>Classes d&apos;équivalence</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-mxoqk7ab-zptu1cj76</odePageId>
+          <odeBlockId>block-mxoqk7ad-ij6wd939g</odeBlockId>
+          <odeIdeviceId>idevice-mxoqk7ad-p4xzdv829</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<p><img src="{{context_path}}/content/resources/img0.3.png" width="181" height="289" alt="dvs" />  <img src="{{context_path}}/content/resources/img1.1.png" width="295" height="282" alt="sdcs" />  </p>
+<p><img src="{{context_path}}/content/resources/img3.1.png" width="123" height="287" alt=" sdv" /><img src="{{context_path}}/content/resources/img2.1.png" width="180" height="288" alt="qds" />   <img src="{{context_path}}/content/resources/img4.1.png" width="244" height="269" alt="trez" /></p>
+<p><img src="{{context_path}}/content/resources/img5.1.png" width="539" height="387" alt="dfs" /></p>
+<p><img src="{{context_path}}/content/resources/img6.1.png" width="546" height="409" alt="sd" /></p>
+<p></p>
+<p>Animation Schéma cinématique 3D :</p>
+<p><video width="320" height="240" controls="controls">
+<source src="{{context_path}}/content/resources/Assem1.mp4" type="video/mp4" /></video></p>
+<p><video width="320" height="240" controls="controls">
+<source src="{{context_path}}/content/resources/Assem2.mp4" type="video/mp4" /></video></p>
+<p><video width="320" height="240" controls="controls">
+<source src="{{context_path}}/content/resources/Assem3.mp4" type="video/mp4" /></video></p>]]></htmlView>
+          <jsonProperties><![CDATA[{"textTextarea":"<p><img src=\"{{context_path}}/content/resources/img0.3.png\" width=\"181\" height=\"289\" alt=\"dvs\" />  <img src=\"{{context_path}}/content/resources/img1.1.png\" width=\"295\" height=\"282\" alt=\"sdcs\" />  </p>\n<p><img src=\"{{context_path}}/content/resources/img3.1.png\" width=\"123\" height=\"287\" alt=\" sdv\" /><img src=\"{{context_path}}/content/resources/img2.1.png\" width=\"180\" height=\"288\" alt=\"qds\" />   <img src=\"{{context_path}}/content/resources/img4.1.png\" width=\"244\" height=\"269\" alt=\"trez\" /></p>\n<p><img src=\"{{context_path}}/content/resources/img5.1.png\" width=\"539\" height=\"387\" alt=\"dfs\" /></p>\n<p><img src=\"{{context_path}}/content/resources/img6.1.png\" width=\"546\" height=\"409\" alt=\"sd\" /></p>\n<p></p>\n<p>Animation Schéma cinématique 3D :</p>\n<p><video width=\"320\" height=\"240\" controls=\"controls\">\n<source src=\"{{context_path}}/content/resources/Assem1.mp4\" type=\"video/mp4\" /></video></p>\n<p><video width=\"320\" height=\"240\" controls=\"controls\">\n<source src=\"{{context_path}}/content/resources/Assem2.mp4\" type=\"video/mp4\" /></video></p>\n<p><video width=\"320\" height=\"240\" controls=\"controls\">\n<source src=\"{{context_path}}/content/resources/Assem3.mp4\" type=\"video/mp4\" /></video></p>"}]]></jsonProperties>
+          <odeComponentsOrder>1</odeComponentsOrder>
+          <odeComponentsProperties>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-mxoqk7ab-fn5b9p9si</odePageId>
+  <odeParentPageId></odeParentPageId>
+  <pageName>Activité 1</pageName>
+  <odeNavStructureOrder>3</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Activité 1</value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-mxoqk7ab-fn5b9p9si</odePageId>
+      <odeBlockId>block-mxoqk7ad-0kizx7e78</odeBlockId>
+      <blockName></blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>0</odePagStructureOrder>
+      <odePagStructureProperties>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-mxoqk7ab-fn5b9p9si</odePageId>
+          <odeBlockId>block-mxoqk7ad-0kizx7e78</odeBlockId>
+          <odeIdeviceId>idevice-mxoqk7ad-3385f2xhu</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<p><a href="exe-node:page-mxoqk7ab-zgfqp80cq">Lancer la simulation</a></p>
+<p><a href="exe-node:page-mxoqk7ab-1xbpbjz4n" title="CIR et triangle des vitesses" class="exe-tooltip plain-tt">Equiprojectivité</a></p>
+<p><a href="exe-node:page-mxoqk7ab-jpv5deb3g">Projection</a></p>
+<p><a href="exe-node:page-mxoqk7ab-fs5fnh2e7">Rappel sur les vecteurs, mouvements, trajectoires…</a></p>]]></htmlView>
+          <jsonProperties><![CDATA[{"textTextarea":"<p><a href=\"exe-node:page-mxoqk7ab-zgfqp80cq\">Lancer la simulation</a></p>\n<p><a href=\"exe-node:page-mxoqk7ab-1xbpbjz4n\" title=\"CIR et triangle des vitesses\" class=\"exe-tooltip plain-tt\">Equiprojectivité</a></p>\n<p><a href=\"exe-node:page-mxoqk7ab-jpv5deb3g\">Projection</a></p>\n<p><a href=\"exe-node:page-mxoqk7ab-fs5fnh2e7\">Rappel sur les vecteurs, mouvements, trajectoires…</a></p>"}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-mxoqk7ab-x0etj5vnw</odePageId>
+  <odeParentPageId></odeParentPageId>
+  <pageName>Activité 2</pageName>
+  <odeNavStructureOrder>4</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Activité 2</value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-mxoqk7ab-x0etj5vnw</odePageId>
+      <odeBlockId>block-mxoqk7ad-573cscf3q</odeBlockId>
+      <blockName></blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>0</odePagStructureOrder>
+      <odePagStructureProperties>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-mxoqk7ab-x0etj5vnw</odePageId>
+          <odeBlockId>block-mxoqk7ad-573cscf3q</odeBlockId>
+          <odeIdeviceId>idevice-mxoqk7ad-hlzeh1zwj</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<p><a href="exe-node:page-mxoqk7ab-fs5fnh2e7">Rappel sur les vecteurs, mouvements, trajectoires…</a></p>]]></htmlView>
+          <jsonProperties><![CDATA[{"textTextarea":"<p><a href=\"exe-node:page-mxoqk7ab-fs5fnh2e7\">Rappel sur les vecteurs, mouvements, trajectoires…</a></p>"}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-mxoqk7ab-zgfqp80cq</odePageId>
+  <odeParentPageId></odeParentPageId>
+  <pageName>Lancer animation solidworks</pageName>
+  <odeNavStructureOrder>5</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Lancer animation solidworks</value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-mxoqk7ab-zgfqp80cq</odePageId>
+      <odeBlockId>block-mxoqk7ad-tl54zswb1</odeBlockId>
+      <blockName>Lancer la simulation</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>0</odePagStructureOrder>
+      <odePagStructureProperties>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-mxoqk7ab-zgfqp80cq</odePageId>
+          <odeBlockId>block-mxoqk7ad-tl54zswb1</odeBlockId>
+          <odeIdeviceId>idevice-mxoqk7ad-1dr4p0ef0</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<p><video width="320" height="240" controls="controls">
+<source src="{{context_path}}/content/resources/lancer_animation.mp4" type="video/mp4" /></video></p>]]></htmlView>
+          <jsonProperties><![CDATA[{"textTextarea":"<p><video width=\"320\" height=\"240\" controls=\"controls\">\n<source src=\"{{context_path}}/content/resources/lancer_animation.mp4\" type=\"video/mp4\" /></video></p>"}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-mxoqk7ab-1xbpbjz4n</odePageId>
+  <odeParentPageId></odeParentPageId>
+  <pageName>EQUIPROJECTIVITÉ</pageName>
+  <odeNavStructureOrder>6</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>EQUIPROJECTIVITÉ</value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-mxoqk7ab-1xbpbjz4n</odePageId>
+      <odeBlockId>block-mxoqk7ad-6mrx0tmja</odeBlockId>
+      <blockName>Principe :</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>0</odePagStructureOrder>
+      <odePagStructureProperties>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-mxoqk7ab-1xbpbjz4n</odePageId>
+          <odeBlockId>block-mxoqk7ad-6mrx0tmja</odeBlockId>
+          <odeIdeviceId>idevice-mxoqk7ad-fr7wmj0b3</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<p>Soit A et B deux points d’un solide en mouvement plan quelconque.</p>
+<blockquote>
+<p><span style="color: #ff0000;">Les projections des vitesses de A et de B sur la droite (AB) sont égales.</span></p>
+</blockquote>]]></htmlView>
+          <jsonProperties><![CDATA[{"textTextarea":"<p>Soit A et B deux points d’un solide en mouvement plan quelconque.</p>\n<blockquote>\n<p><span style=\"color: #ff0000;\">Les projections des vitesses de A et de B sur la droite (AB) sont égales.</span></p>\n</blockquote>"}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+    <odePagStructure>
+      <odePageId>page-mxoqk7ab-1xbpbjz4n</odePageId>
+      <odeBlockId>block-mxoqk7ad-4ytsytu3d</odeBlockId>
+      <blockName>En pratique :</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-mxoqk7ab-1xbpbjz4n</odePageId>
+          <odeBlockId>block-mxoqk7ad-4ytsytu3d</odeBlockId>
+          <odeIdeviceId>idevice-mxoqk7ad-7km1rlg0i</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<p>Les directions des deux vitesses doivent être connue, la méthode permet de trouver la norme de la seconde vitesse.</p>
+<p><img src="{{context_path}}/content/resources/equiprojectivite.gif" alt="" width="480" height="550" /></p>
+<p>Attention : cette méthode s’applique à deux points d’une même pièce.</p>]]></htmlView>
+          <jsonProperties><![CDATA[{"textTextarea":"<p>Les directions des deux vitesses doivent être connue, la méthode permet de trouver la norme de la seconde vitesse.</p>\n<p><img src=\"{{context_path}}/content/resources/equiprojectivite.gif\" alt=\"\" width=\"480\" height=\"550\" /></p>\n<p>Attention : cette méthode s’applique à deux points d’une même pièce.</p>"}]]></jsonProperties>
+          <odeComponentsOrder>1</odeComponentsOrder>
+          <odeComponentsProperties>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-mxoqk7ab-jpv5deb3g</odePageId>
+  <odeParentPageId></odeParentPageId>
+  <pageName>PROJECTION</pageName>
+  <odeNavStructureOrder>7</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>PROJECTION</value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-mxoqk7ab-jpv5deb3g</odePageId>
+      <odeBlockId>block-mxoqk7ad-6cmgeh0jb</odeBlockId>
+      <blockName></blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>0</odePagStructureOrder>
+      <odePagStructureProperties>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-mxoqk7ab-jpv5deb3g</odePageId>
+          <odeBlockId>block-mxoqk7ad-6cmgeh0jb</odeBlockId>
+          <odeIdeviceId>idevice-mxoqk7ad-mdvmq82d8</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<p>On désire projeter le vecteur V sur la droite rouge.</p>
+<p>On place le grand coté de l’équerre sur la droite rouge et le petit coté sur l’extrémité du vecteur.</p>
+<p><img src="{{context_path}}/content/resources/projection.gif" alt="" width="459" height="526" /></p>]]></htmlView>
+          <jsonProperties><![CDATA[{"textTextarea":"<p>On désire projeter le vecteur V sur la droite rouge.</p>\n<p>On place le grand coté de l’équerre sur la droite rouge et le petit coté sur l’extrémité du vecteur.</p>\n<p><img src=\"{{context_path}}/content/resources/projection.gif\" alt=\"\" width=\"459\" height=\"526\" /></p>"}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-mxoqk7ab-fs5fnh2e7</odePageId>
+  <odeParentPageId></odeParentPageId>
+  <pageName>Rappel sur les vecteurs vitesse</pageName>
+  <odeNavStructureOrder>8</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Rappel sur les vecteurs vitesse</value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-mxoqk7ab-fs5fnh2e7</odePageId>
+      <odeBlockId>block-mxoqk7ad-el2u7lpqd</odeBlockId>
+      <blockName>Rappel sur les vecteurs</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>0</odePagStructureOrder>
+      <odePagStructureProperties>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-mxoqk7ab-fs5fnh2e7</odePageId>
+          <odeBlockId>block-mxoqk7ad-el2u7lpqd</odeBlockId>
+          <odeIdeviceId>idevice-mxoqk7ad-jojlpzi05</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<p>En mécanique, le vecteur est une grandeur définie par une Intensité, une Direction, un Sens et un Point d’Application.</p>
+<p>La <span style="color: #ff0000;"><strong>Direction</strong> </span>est la droite support du vecteur<img src="{{context_path}}/content/resources/img0.4.png" width="253" height="282" alt="srd" style="float: right;" /><br />Le <span style="color: #ff0000;"><strong>Sens</strong> </span>représente l’orientation « origine - extrémité » symbolisé par la flèche<br />Le <span style="color: #ff0000;"><strong>Point d’Application</strong></span> est dans le cas général le point d’origine du vecteur<br />L’ <span style="color: #ff0000;"><strong>Intensité</strong></span> ( module ou norme ) est représentée par la longueur du vecteur</p>]]></htmlView>
+          <jsonProperties><![CDATA[{"textTextarea":"<p>En mécanique, le vecteur est une grandeur définie par une Intensité, une Direction, un Sens et un Point d’Application.</p>\n<p>La <span style=\"color: #ff0000;\"><strong>Direction</strong> </span>est la droite support du vecteur<img src=\"{{context_path}}/content/resources/img0.4.png\" width=\"253\" height=\"282\" alt=\"srd\" style=\"float: right;\" /><br />Le <span style=\"color: #ff0000;\"><strong>Sens</strong> </span>représente l’orientation « origine - extrémité » symbolisé par la flèche<br />Le <span style=\"color: #ff0000;\"><strong>Point d’Application</strong></span> est dans le cas général le point d’origine du vecteur<br />L’ <span style=\"color: #ff0000;\"><strong>Intensité</strong></span> ( module ou norme ) est représentée par la longueur du vecteur</p>"}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+    <odePagStructure>
+      <odePageId>page-mxoqk7ab-fs5fnh2e7</odePageId>
+      <odeBlockId>block-mxoqk7ad-qafhpab8d</odeBlockId>
+      <blockName>SOLIDE en mouvement de TRANSLATION</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-mxoqk7ab-fs5fnh2e7</odePageId>
+          <odeBlockId>block-mxoqk7ad-qafhpab8d</odeBlockId>
+          <odeIdeviceId>idevice-mxoqk7ad-at3n3q0g7</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<p>Le vecteur vitesse <math xmlns="http://www.w3.org/1998/Math/MathML"><msub><mover accent="true"><mi>V</mi><mo>→</mo></mover><mrow><mi>A</mi><mo> </mo><mi>ϵ</mi><mo> </mo><mn>1</mn><mo>/</mo><mn>0</mn></mrow></msub></math> d’un point A appartenant à un solide 1 en translation rectiligne par rapport à un solide 0 est tel que:</p>
+<blockquote>
+<p>Son point d’application est A<br />Sa direction est la direction de la translation rectiligne<br />Son sens est donné par le sens du mouvement<br />Son module est: <img src="{{context_path}}/content/resources/img0.5.png" width="268" height="52" alt="sd" /><br /><br /></p>
+<p><img src="{{context_path}}/content/resources/img1.3.png" width="586" height="175" alt="qdc" /></p>
+</blockquote>]]></htmlView>
+          <jsonProperties><![CDATA[{"textTextarea":"<p>Le vecteur vitesse <math xmlns=\"http://www.w3.org/1998/Math/MathML\"><msub><mover accent=\"true\"><mi>V</mi><mo>→</mo></mover><mrow><mi>A</mi><mo> </mo><mi>ϵ</mi><mo> </mo><mn>1</mn><mo>/</mo><mn>0</mn></mrow></msub></math> d’un point A appartenant à un solide 1 en translation rectiligne par rapport à un solide 0 est tel que:</p>\n<blockquote>\n<p>Son point d’application est A<br />Sa direction est la direction de la translation rectiligne<br />Son sens est donné par le sens du mouvement<br />Son module est: <img src=\"{{context_path}}/content/resources/img0.5.png\" width=\"268\" height=\"52\" alt=\"sd\" /><br /><br /></p>\n<p><img src=\"{{context_path}}/content/resources/img1.3.png\" width=\"586\" height=\"175\" alt=\"qdc\" /></p>\n</blockquote>"}]]></jsonProperties>
+          <odeComponentsOrder>1</odeComponentsOrder>
+          <odeComponentsProperties>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+    <odePagStructure>
+      <odePageId>page-mxoqk7ab-fs5fnh2e7</odePageId>
+      <odeBlockId>block-mxoqk7ad-pc29ayt6r</odeBlockId>
+      <blockName>SOLIDE en mouvement de ROTATION</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>2</odePagStructureOrder>
+      <odePagStructureProperties>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-mxoqk7ab-fs5fnh2e7</odePageId>
+          <odeBlockId>block-mxoqk7ad-pc29ayt6r</odeBlockId>
+          <odeIdeviceId>idevice-mxoqk7ad-6rftiegyu</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<h1><span style="color: #3366ff;">1.Lois du mouvement</span></h1>
+<p>La trajectoire est un cercle<img src="{{context_path}}/content/resources/img0.6.png" width="269" height="249" alt="qdc" style="float: left;" /><br />La vitesse est constante<br />L’accélération est nulle</p>
+<p>Accélération angulaire : α = 0 <br />Vitesse angulaire : ω(t) = ω <sub>0</sub><br />Angle parcouru : θ (t) = ω <sub>0</sub> × t<br />Espace parcouru : e<sub>B</sub> = ω<sub> 0</sub> × R ×t<br /> </p>
+<p></p>
+<h1><span style="color: #3366ff;">2.Vitesse du point</span></h1>
+<p>Pendant la rotation, le point B passe de B0 à B.</p>
+<p>Vitesse linéaire (en m/s ) : <img src="{{context_path}}/content/resources/img1.4.png" width="135" height="29" alt="sd" /><br />R =OB est la distance du point à l’axe de rotation</p>
+<p><img src="{{context_path}}/content/resources/img3.2.png" width="306" height="238" alt="sd" /></p>
+<h1><span style="color: #3366ff;">3.Proportionnalité (triangle des vitesses)</span></h1>
+<p>Il existe une proportionnalité entre la norme et de rayon :</p>
+<p><img src="{{context_path}}/content/resources/img2.2.png" width="184" height="54" alt="sd" /></p>
+<h1><span style="color: #3366ff;">4.Fréquence de rotation</span></h1>
+<p>Pour transformer des tr/min en rad/s  <img src="{{context_path}}/content/resources/img4.2.png" width="219" height="48" alt="dfsdv" /></p>]]></htmlView>
+          <jsonProperties><![CDATA[{"textTextarea":"<h1><span style=\"color: #3366ff;\">1.Lois du mouvement</span></h1>\n<p>La trajectoire est un cercle<img src=\"{{context_path}}/content/resources/img0.6.png\" width=\"269\" height=\"249\" alt=\"qdc\" style=\"float: left;\" /><br />La vitesse est constante<br />L’accélération est nulle</p>\n<p>Accélération angulaire : α = 0 <br />Vitesse angulaire : ω(t) = ω <sub>0</sub><br />Angle parcouru : θ (t) = ω <sub>0</sub> × t<br />Espace parcouru : e<sub>B</sub> = ω<sub> 0</sub> × R ×t<br /> </p>\n<p></p>\n<h1><span style=\"color: #3366ff;\">2.Vitesse du point</span></h1>\n<p>Pendant la rotation, le point B passe de B0 à B.</p>\n<p>Vitesse linéaire (en m/s ) : <img src=\"{{context_path}}/content/resources/img1.4.png\" width=\"135\" height=\"29\" alt=\"sd\" /><br />R =OB est la distance du point à l’axe de rotation</p>\n<p><img src=\"{{context_path}}/content/resources/img3.2.png\" width=\"306\" height=\"238\" alt=\"sd\" /></p>\n<h1><span style=\"color: #3366ff;\">3.Proportionnalité (triangle des vitesses)</span></h1>\n<p>Il existe une proportionnalité entre la norme et de rayon :</p>\n<p><img src=\"{{context_path}}/content/resources/img2.2.png\" width=\"184\" height=\"54\" alt=\"sd\" /></p>\n<h1><span style=\"color: #3366ff;\">4.Fréquence de rotation</span></h1>\n<p>Pour transformer des tr/min en rad/s  <img src=\"{{context_path}}/content/resources/img4.2.png\" width=\"219\" height=\"48\" alt=\"dfsdv\" /></p>"}]]></jsonProperties>
+          <odeComponentsOrder>2</odeComponentsOrder>
+          <odeComponentsProperties>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-mxoqk7ab-229wubow6</odePageId>
+  <odeParentPageId></odeParentPageId>
+  <pageName>C.I.R. et triangle des vitesses</pageName>
+  <odeNavStructureOrder>9</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>C.I.R. et triangle des vitesses</value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-mxoqk7ab-229wubow6</odePageId>
+      <odeBlockId>block-mxoqk7ad-eg0b0mbxf</odeBlockId>
+      <blockName>Principe:</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>0</odePagStructureOrder>
+      <odePagStructureProperties>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-mxoqk7ab-229wubow6</odePageId>
+          <odeBlockId>block-mxoqk7ad-eg0b0mbxf</odeBlockId>
+          <odeIdeviceId>idevice-mxoqk7ad-jtnhcjxou</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<p>Si le solide 1 est en mouvement plan par rapport au solide 0, il existe un point et un seul de 1 dont la vitesse est nulle par rapport à 0.</p>
+<p><img src="{{context_path}}/content/resources/triangle_vitesse.gif" alt="" width="547" height="209" /></p>
+<p><img src="{{context_path}}/content/resources/img1.2.png" width="263" height="83" alt="sd" /></p>]]></htmlView>
+          <jsonProperties><![CDATA[{"textTextarea":"<p>Si le solide 1 est en mouvement plan par rapport au solide 0, il existe un point et un seul de 1 dont la vitesse est nulle par rapport à 0.</p>\n<p><img src=\"{{context_path}}/content/resources/triangle_vitesse.gif\" alt=\"\" width=\"547\" height=\"209\" /></p>\n<p><img src=\"{{context_path}}/content/resources/img1.2.png\" width=\"263\" height=\"83\" alt=\"sd\" /></p>"}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+    <odePagStructure>
+      <odePageId>page-mxoqk7ab-229wubow6</odePageId>
+      <odeBlockId>block-mxoqk7ad-hs6wddu83</odeBlockId>
+      <blockName>En pratique :</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-mxoqk7ab-229wubow6</odePageId>
+          <odeBlockId>block-mxoqk7ad-hs6wddu83</odeBlockId>
+          <odeIdeviceId>idevice-mxoqk7ad-11bot31bn</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<p>Le Centre Instantané de Rotation (CIR) d’un solide en mouvement plan se trouve <span style="color: #ff0000;">à l’intersection des perpendiculaires aux directions des vitesses</span> de tous les points du solide. <br />Les directions (non parallèles) des vitesses de 2 points du solide permettent de déterminer la position du CIR. Il est ensuite possible de déterminer la direction de la vitesse <span style="color: #ff0000;">de n’importe quel point du solide</span>.<br />Pour la norme, on applique la méthode du <span style="color: #ff0000;">« triangle des vitesses »</span>:</p>
+<p></p>
+<blockquote>
+<p>On connait VA => Nous pouvons déterminer VB et VC</p>
+</blockquote>
+<p></p>]]></htmlView>
+          <jsonProperties><![CDATA[{"textTextarea":"<p>Le Centre Instantané de Rotation (CIR) d’un solide en mouvement plan se trouve <span style=\"color: #ff0000;\">à l’intersection des perpendiculaires aux directions des vitesses</span> de tous les points du solide. <br />Les directions (non parallèles) des vitesses de 2 points du solide permettent de déterminer la position du CIR. Il est ensuite possible de déterminer la direction de la vitesse <span style=\"color: #ff0000;\">de n’importe quel point du solide</span>.<br />Pour la norme, on applique la méthode du <span style=\"color: #ff0000;\">« triangle des vitesses »</span>:</p>\n<p></p>\n<blockquote>\n<p>On connait VA => Nous pouvons déterminer VB et VC</p>\n</blockquote>\n<p></p>"}]]></jsonProperties>
+          <odeComponentsOrder>1</odeComponentsOrder>
+          <odeComponentsProperties>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+</odeNavStructures>
+</ode>
